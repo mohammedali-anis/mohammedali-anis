@@ -121,7 +121,7 @@ Oracle Cloud · Elastic Stack · Nexus · Jira · Confluence
         <img src="https://img.shields.io/badge/JavaScript-0c1930?style=flat-square&logo=javascript&logoColor=65ffda"/>
         <img src="https://img.shields.io/badge/PWA-0c1930?style=flat-square&logo=pwa&logoColor=ac94ff"/>
       </p>
-      <a href="https://athkar.alianis.de">
+      <a href="https://sakina.alianis.de">
         <b>Visit application ↗</b>
       </a>
     </td>
