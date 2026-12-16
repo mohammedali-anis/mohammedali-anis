@@ -282,10 +282,6 @@ and working on personal technology projects.
 
 <div align="center">
 
-  <b>From Aleppo to Siegen.</b>
-
-  <br><br>
-
   <a href="https://www.alianis.de">alianis.de</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mhdali-anis/">LinkedIn</a>
