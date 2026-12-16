@@ -1,108 +1,296 @@
-<p>
-  <h1 align="center"><b>Here is Ali <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></b></h1>
+
+<h1 align="center">Hi, I'm Ali 👋</h1>
+
+<p align="center">
+  <strong>Mohammed Ali Anis</strong><br>
+  Software Engineer · Backend, Cloud & Enterprise Integration
 </p>
 
-My name is Ali and I'm Infromatic Engineer graduated from [Siegen University](https://www.uni-siegen.de/start/), Siegen Germany.
-Currently i am working as Software Developer in [ROLAND Rechtsschutz-Versicherungs-AG](https://www.roland-rechtsschutz.de/), Köln - Germany.
+<p align="center">
+  Siegen / Cologne, Germany
+</p>
 
+<p align="center">
+  <a href="https://www.alianis.de">
+    <img src="https://img.shields.io/badge/alianis.de-Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/mohammed-ali-anis-b0b57212a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn">
+  </a>
+  <a href="mailto:moh.ali.anis@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=2dd4bf" alt="Email">
+  </a>
+</p>
 
-Here are some infos to get some ideas about me :
-<img align="right" height="250" alt="GIF" src="https://i.pinimg.com/originals/79/de/d2/79ded2fb2505f86ae4716b3fedf8b0a8.gif" />
-- 🔭 I’m working as Software Developer at [ROLAND Rechtsschutz-Versicherungs](https://www.roland-rechtsschutz.de/), Köln 🇩🇪
-- 🤓 I'm Java programmer and web developer
-- 🥅 2026 Goals: Contribute to Open Source projects
-- 💬 Ask me about anything you want 😊
-- 😄 Pronouns: he / his
-- ⚡ Fun fact: I speak 4 languages English 🇺🇸 , German 🇩🇪 , Turkish 🇹🇷 and Arabic 🇸🇾
-- 🏡 Originally from **Aleppo** 🇸🇾, living in **Siegen** 🇩🇪
+---
 
-<!--
-### ✈️ Visited Countries : 🇲🇹 🇹🇷 🇩🇪 🇦🇹 🇪🇸 🇱🇧 🇨🇭 🇮🇹 🇫🇷 🇳🇱 🇮🇪 🇨🇿 🇸🇾 
--->
+### About me
 
+I'm Ali, a software engineer originally from Aleppo, Syria,
+now living in Siegen, Germany.
 
-### ⚙️ Languages and Tools:
-<!-- start tools and languages -->
-<!--
-<img align="left" alt="java" width="30px" src="images/java.png" />
-<img align="left" alt="apache" width="30px" src="images/apache.png" />
-<img align="left" alt="jsp" width="30px" src="images/jsp.png" />
-<img align="left" alt="sqlite" width="30px" src="images/sqlite.png" />
-<img align="left" alt="mysql" width="30px" src="images/mysql.png" />
-<img align="left" alt="javascript" width="30px" src="images/javascript.png" />
-<img align="left" alt="html" width="30px" src="images/html.png" />
-<img align="left" alt="css" width="30px" src="images/css.png" />
-<img align="left" alt="bootstap" width="30px" src="images/bootstrap.png" />
-<img align="left" alt="c++" width="30px" src="images/c++.png" />
-<img align="left" alt="ccna" width="30px" src="images/ccna.png" />
-<img align="left" alt="github" width="30px" src="images/github-white.png" />
-<img align="left" alt="photoshop" width="30px" src="images/photoshop.png" />
--->
-<img align="left" alt="spring2" width="30px" src="images/spring2.png" />
-<img align="left" alt="java" width="30px" src="images/java.png" />
-<img align="left" alt="apache" width="30px" src="images/apache.png" />
-<img align="left" alt="jsp" width="30px" src="images/jsp.png" />
-<img align="left" alt="sqlite" width="30px" src="images/sqlite.png" />
-<img align="left" alt="mysql" width="30px" src="images/mysql.png" />
-<img align="left" alt="html" width="30px" src="images/html.png" />
-<img align="left" alt="css" width="30px" src="images/css.png" />
-<img align="left" alt="ccna" width="30px" src="images/ccna.png" />
-<img align="left" alt="github" width="30px" src="images/github-white.png" />
-<img align="left" alt="Jira" width="30px" src="images/jira.png" />
-<img align="left" alt="photoshop" width="30px" src="images/photoshop.png" />
-<!-- start tools and languages -->
-<br />
-<br />
+I studied Computer Science at the
+[University of Siegen](https://www.uni-siegen.de/)
+and have been working in the insurance industry since 2022.
 
-### 🌍 Languages :
+I currently work at
+[ROLAND Rechtsschutz-Versicherungs-AG](https://www.roland-rechtsschutz.de/)
+in Cologne, where I develop backend services, integrate
+enterprise applications and automate business processes.
 
-| Language      | Proficiency                                                               | Certificate                                                 |
-| ------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------|
-| 🇺🇸 English    | Upper Intermediate                                                        |-                                                            |
-| 🇩🇪 German     | C1                                                                        |[DSH 2](https://www.dsh-germany.com)                         |
-| 🇹🇷 Turkish    | C2                                                                        |[Tömer](https://tr.wikipedia.org/wiki/Türkçe_Yeterlik_Sınavı)|
-| 🇸🇾 Arabic     | Native Language                                                           |-                                                            |
+Java and Spring Boot are my main tools at work.
+Outside of work, I enjoy building personal applications,
+running my own cloud infrastructure and automating
+things that I would otherwise have to do manually.
 
-<br>
+- Working with Java, Spring Boot and distributed systems.
+- Interested in backend architecture, cloud and automation.
+- Currently building and maintaining my own self-hosted applications.
+- Speaking four languages: Arabic, German, English and Turkish.
 
-### 💻 Project has been done in 2021 :
-<a href="https://github.com/mohammedali-anis/Website-Elkenroth">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=mohammedali-anis&repo=Website-Elkenroth&theme=dark" />
-</a>
-<a href="https://github.com/mohammedali-anis/Plattform_VAKS_Siegen">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/pin/?username=mohammedali-anis&repo=Plattform_VAKS_Siegen&theme=dark" />
-</a>
+More about me and my work:
+**[www.alianis.de](https://www.alianis.de)**
 
-<br><br><br><br><br><br><br><br><br>
+---
 
-### 📈 My GitHub Stats :
+### Professional experience
 
-<a href="#">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=mohammedali-anis&&theme=dark&count_private=true&show_icons=true&hide=prs,issues,contribs" />
-</a>
+| Company | Position | Period |
+| :--- | :--- | :--- |
+| ROLAND Rechtsschutz | Software Engineer | Aug 2024 – Present |
+| Barmenia Versicherungen | Software Developer | Sep 2022 – Jul 2024 |
+| S-Biosystems | Software Development Intern | 2022 |
+| University of Siegen | B.Sc. Computer Science | 2019 – 2022 |
 
-<br><br><br><br><br><br><br><br>
+My day-to-day work includes:
 
-### 📬 Find me on :
- <a href="mailto:moh.ali.anis@gmail.com" align="center">
-  <img align="left" alt="gmail" width="22px" src="images/Gmail_Logo_White_512px.png" />
-</a>
- <a href="https://www.instagram.com/mohammedali.anis/" align="center">
-  <img align="left" alt="spring2" width="22px" src="images/Instagram_Glyph_White.png" />
-</a>
- <a href="https://wa.me/00491629222748">
-  <img align="left" alt="whatsapp" width="22px" src="images/Digital_Glyph_White.png" />
-</a>
- <a href="https://www.facebook.com/mohammedali.anis/">
-  <img align="left" alt="facebook" width="22px" src="images/icons8-facebook-logo-50.png" />
-</a>
- <a href="https://www.linkedin.com/in/mohammed-ali-anis-b0b57212a/">
-  <img align="left" alt="linkedin" width="22px" src="images/linkedin-app-white-icon.webp" />
-</a>
- <a href="https://stackoverflow.com/users/14376890/mohammed-ali-anis">
-  <img align="left" alt="stackoverflow" width="22px" src="images/stackoverflow-xxl.png" />
-</a>
- <a href="https://open.spotify.com/user/partyaccount123321">
-  <img align="left" alt="spotify" width="22px" src="images/spotify-xxl.png" />
-</a>
-  </P>
+- Developing Java and Spring Boot applications.
+- Designing and integrating REST APIs.
+- Working with Self-Contained Systems (SCS).
+- Implementing business processes with Camunda, BPMN and DMN.
+- Database integration and migration.
+- Application modernization and dependency upgrades.
+- Automated testing, code reviews and CI/CD.
+- International enterprise integration between ROLAND and USAA.
+
+---
+
+### Technologies
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=dark" alt="Backend">
+</p>
+
+Java 17/21 · Spring Boot · Spring Framework · REST APIs · OpenAPI · MapStruct
+
+**Databases & Process Automation**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark" alt="Databases">
+</p>
+
+Oracle · PostgreSQL · MongoDB · Redis · Flyway · Camunda · BPMN · DMN
+
+**Cloud & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,jenkins,linux,nginx,githubactions,gitlab&theme=dark" alt="Cloud and DevOps">
+</p>
+
+AWS · Google Cloud · Oracle Cloud · Docker · Jenkins · NGINX · Linux · CI/CD
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,angular&theme=dark" alt="Frontend">
+</p>
+
+HTML · CSS · JavaScript · TypeScript · Vue.js · Angular · PWA
+
+**Development & Quality**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=idea,git,github,postman&theme=dark" alt="Development tools">
+</p>
+
+IntelliJ IDEA · Git · JUnit 5 · Mockito · Playwright · SonarQube · Jira · Confluence
+
+---
+
+### Selected projects
+
+A few things I've built, both during my studies and in my spare time.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AnisCloud</h3>
+      <p>
+        My personal self-hosted platform for managing services,
+        monitoring system resources, deployments and everyday
+        automations on Oracle Cloud.
+      </p>
+      <p>
+        <code>Java</code>
+        <code>Spring Boot</code>
+        <code>Linux</code>
+        <code>NGINX</code>
+      </p>
+      <sub>Private project · Self-hosted</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sakina</h3>
+      <p>
+        A mobile-friendly progressive web application for
+        daily morning remembrance, hosted on my own infrastructure.
+      </p>
+      <p>
+        <code>JavaScript</code>
+        <code>HTML</code>
+        <code>CSS</code>
+        <code>PWA</code>
+      </p>
+      <a href="https://athkar.alianis.de">Open application ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Personal Portfolio</h3>
+      <p>
+        My professional website, presenting my experience,
+        technical background and personal projects.
+        Self-hosted with automated deployments.
+      </p>
+      <p>
+        <code>JavaScript</code>
+        <code>NGINX</code>
+        <code>GitHub Actions</code>
+      </p>
+      <a href="https://www.alianis.de">Website ↗</a>
+      ·
+      <a href="https://github.com/mohammedali-anis/portfolio">Source code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>VAKS Platform</h3>
+      <p>
+        A web application developed to digitize and simplify
+        administrative workflows for a social organization
+        in Siegen.
+      </p>
+      <p>
+        <code>Web Development</code>
+        <code>University Project</code>
+      </p>
+      <a href="https://github.com/mohammedali-anis/Plattform_VAKS_Siegen">Source code ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Website Elkenroth</h3>
+      <p>
+        A website and content management system for the
+        municipality of Elkenroth, Germany.
+      </p>
+      <p>
+        <code>Java</code>
+        <code>CMS</code>
+        <code>Web Development</code>
+      </p>
+      <a href="https://github.com/mohammedali-anis/Website-Elkenroth">Source code ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Other projects</h3>
+      <p>
+        Additional university projects, experiments,
+        applications and personal automation tools.
+      </p>
+      <p>
+        <code>Java</code>
+        <code>Automation</code>
+        <code>Web</code>
+      </p>
+      <a href="https://github.com/mohammedali-anis?tab=repositories">View repositories ↗</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Certifications & Training
+
+| Certification / Training | Organization | Year |
+| :--- | :--- | :--- |
+| Professional Cloud Developer | Google Cloud | 2025 |
+| CIB seven Developer Training | Miragon / CIB seven | 2026 |
+
+---
+
+### Development activity
+
+<p align="center">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedali-anis&bg_color=0d1117&color=94a3b8&line=2dd4bf&point=2dd4bf&area=true&hide_border=true&custom_title=GitHub%20Activity"
+    alt="GitHub contribution activity"
+  >
+</p>
+
+<p align="center">
+  <img
+    height="160"
+    src="https://github-readme-stats.vercel.app/api?username=mohammedali-anis&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=cbd5e1&icon_color=2dd4bf"
+    alt="GitHub statistics"
+  >
+  <img
+    height="160"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedali-anis&layout=compact&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=cbd5e1&langs_count=6"
+    alt="Repository languages"
+  >
+</p>
+
+Most of my professional development happens in private
+enterprise GitLab repositories, so my public GitHub
+activity only reflects part of my work.
+
+My professional contribution history is available on
+[alianis.de](https://www.alianis.de/#activity).
+
+---
+
+### Languages
+
+| Language | Proficiency |
+| :--- | :--- |
+| 🇸🇾 Arabic | Native |
+| 🇩🇪 German | C1 · DSH II |
+| 🇬🇧 English | Professional working proficiency |
+| 🇹🇷 Turkish | C1 · TÖMER |
+
+---
+
+### A little more about me
+
+When I'm not working on enterprise applications,
+I'm usually experimenting with my own server,
+building a small side project or finding a way
+to automate another repetitive task.
+
+I also enjoy playing chess.
+
+---
+
+<p align="center">
+  <a href="https://www.alianis.de">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-ali-anis-b0b57212a/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://stackoverflow.com/users/14376890/mohammed-ali-anis">Stack Overflow</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:moh.ali.anis@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <sub>From Aleppo to Siegen.</sub>
+</p>
