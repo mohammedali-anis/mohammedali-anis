@@ -1,0 +1,196 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="300"
+     viewBox="0 0 1000 300"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Mohammed Ali Anis</title>
+  <desc id="description">
+    Software Engineer — Backend, Cloud and Enterprise Integration
+  </desc>
+
+  <defs>
+
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a101d"/>
+      <stop offset="55%" stop-color="#0d1729"/>
+      <stop offset="100%" stop-color="#15213b"/>
+    </linearGradient>
+
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#65ffda"/>
+      <stop offset="52%" stop-color="#62caff"/>
+      <stop offset="100%" stop-color="#ac94ff"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#62caff" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#62caff" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid"
+             width="32"
+             height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            stroke="#7186ac"
+            stroke-opacity=".08"
+            fill="none"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect width="1000" height="300" rx="20"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Background -->
+
+    <rect width="1000" height="300"
+          fill="url(#background)"/>
+
+    <rect width="1000" height="300"
+          fill="url(#grid)"/>
+
+    <ellipse cx="820"
+             cy="145"
+             rx="175"
+             ry="140"
+             fill="url(#glow)"/>
+
+    <!-- Decorative technical strands -->
+
+    <g fill="none"
+       stroke="url(#brand)"
+       stroke-width="1"
+       opacity=".14">
+
+      <path d="M610 48 C720 5 855 155 976 40"/>
+      <path d="M610 76 C720 35 855 170 976 72"/>
+      <path d="M610 104 C720 65 855 185 976 104"/>
+      <path d="M610 132 C720 95 855 200 976 136"/>
+      <path d="M610 160 C720 125 855 215 976 168"/>
+      <path d="M610 188 C720 155 855 230 976 200"/>
+      <path d="M610 216 C720 185 855 245 976 232"/>
+
+    </g>
+
+    <!-- Eyebrow -->
+
+    <circle cx="45"
+            cy="42"
+            r="4"
+            fill="#65ffda"/>
+
+    <text x="58"
+          y="47"
+          fill="#9badc8"
+          font-family="monospace"
+          font-size="12"
+          letter-spacing="2">
+      SOFTWARE ENGINEER / GERMANY
+    </text>
+
+    <!-- Name -->
+
+    <text x="40"
+          y="119"
+          fill="#f1f5ff"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="55"
+          font-weight="700"
+          letter-spacing="-2">
+      Mohammed
+    </text>
+
+    <text x="40"
+          y="181"
+          fill="url(#brand)"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="60"
+          font-weight="700"
+          letter-spacing="-2">
+      Ali Anis.
+    </text>
+
+    <!-- Professional role -->
+
+    <text x="43"
+          y="221"
+          fill="#b9c9df"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="18">
+      Backend · Cloud · Enterprise Integration
+    </text>
+
+    <!-- Website -->
+
+    <text x="43"
+          y="265"
+          fill="#65ffda"
+          font-family="monospace"
+          font-size="14">
+      alianis.de
+    </text>
+
+    <!-- Original MAA brand mark -->
+
+    <g transform="translate(715 83) scale(1.7)">
+
+      <rect width="120"
+            height="72"
+            rx="18"
+            fill="#0c1930"
+            stroke="#344762"
+            stroke-width=".6"/>
+
+      <g stroke="url(#brand)"
+         stroke-width="7"
+         stroke-linejoin="round"
+         fill="none">
+
+        <path d="M12 54V18L27 40 42 18V51L58 18 74 52 90 18 107 54"/>
+
+      </g>
+
+      <path fill="#71caff"
+            d="M52 51l6-12 6 12z"/>
+
+      <path fill="#a296ff"
+            d="M84 51l6-12 6 12z"/>
+
+    </g>
+
+    <text x="817"
+          y="235"
+          text-anchor="middle"
+          fill="#7489a8"
+          font-family="monospace"
+          font-size="11"
+          letter-spacing="4">
+      JAVA / SPRING
+    </text>
+
+    <!-- Bottom accent -->
+
+    <rect x="0"
+          y="298"
+          width="1000"
+          height="2"
+          fill="url(#brand)"/>
+
+  </g>
+
+  <rect x="1"
+        y="1"
+        width="998"
+        height="298"
+        rx="19"
+        fill="none"
+        stroke="#26364f"/>
+
+</svg>
