@@ -1,7 +1,6 @@
 
 <a href="https://www.alianis.de">
   <img src="./assets/header.svg" width="100%" alt="Mohammed Ali Anis — Software Engineer"/>
-  <img src="./assets/header.svg" width="100%" alt="Mohammed Ali Anis — Software Engineer"/>
 </a>
 
 <div align="center">
